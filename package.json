@@ -1,0 +1,7 @@
+{
+  "name": "course-playback-helper",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": { "check": "node --check course.mjs" },
+  "dependencies": { "playwright": "^1.51.0" }
+}
